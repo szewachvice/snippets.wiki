@@ -1,3 +1,5 @@
+# PBS NEWSHOUR SNIPPETS
+
 >  The last eight years have been the hottest recorded in human history. **That's according to** the European Union's Copernicus Climate Change Service.
 
 ---
